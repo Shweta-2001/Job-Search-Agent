@@ -1,0 +1,12 @@
+# Runtime dependencies for the AI Job Search Agent.
+# Versions are pinned to the ones previously locked in uv.lock.
+# Transitive packages (langgraph, langchain-core, pydantic, ...) are pulled in automatically.
+# Requires Python 3.12+ (see .python-version).
+
+fastapi==0.165.0
+uvicorn==0.55.0
+langchain-groq==1.1.2
+langchain-tavily==0.2.17
+python-dotenv==1.2.2
+tavily-python==0.7.23
+truststore==0.10.5
